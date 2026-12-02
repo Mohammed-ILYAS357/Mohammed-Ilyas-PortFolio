@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Ilyas M | Software Developer</title>
+  <meta name="description" content="Portfolio of Mohammed Ilyas M, a Computer Science (Information Security) student at VIT Vellore looking for a software development internship." />
+
+  <!-- Tiny favicon made from a letter, so no image file is needed -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23c4573a'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fbf4e9' font-family='serif' font-weight='bold'>M</text></svg>" />
+
+  <!-- Fonts: Fraunces (headings), Nunito (body text), Caveat (handwritten touches) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Lets the CSS know JavaScript is available (used for the fade-in effect) -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#home" class="logo">Ilyas<span>.</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="navLinks" class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-text">
+          <p class="hello">hello, I'm</p>
+          <h1>Mohammed Ilyas</h1>
+          <p class="role">Computer Science student (Information Security) at VIT Vellore</p>
+          <p class="intro">
+            I'm looking for a software development internship where I can keep learning,
+            build real projects and grow alongside a team.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">See my projects</a>
+
+            <a href="assets/Mohammed-Ilyas-Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">View resume</a>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/Mohammed-ILYAS357" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/mohammed-ilyas-m-505713374/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://leetcode.com/u/MOHAMMED_ILYAS/" target="_blank" rel="noopener">LeetCode</a>
+          </div>
+        </div>
+
+        <!-- Quick numbers from the resume -->
+        <aside class="facts" aria-label="Quick facts">
+          <div class="fact">
+            <strong>9.19</strong>
+            <span>Current CGPA at VIT</span>
+          </div>
+          <div class="fact">
+            <strong>300+</strong>
+            <span>LeetCode problems solved</span>
+          </div>
+          <div class="fact">
+            <strong>100%</strong>
+            <span>Tuition covered by the STARS scheme</span>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="eyebrow">about me</p>
+        <h2>A little about me</h2>
+
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              I'm a pre-final year student building a strong base in programming, data structures,
+              problem solving and web development. I enjoy learning by making things, which is why
+              I like working on real projects with other people.
+            </p>
+            <p>
+              Alongside web development, my degree has an Information Security focus, and I have
+              presented a research paper on cyber threat analysis at ICCES 2026 with my faculty members.
+            </p>
+          </div>
+
+          <div class="education">
+            <h3>Education</h3>
+
+            <div class="edu-item">
+              <h4>Vellore Institute of Technology, Vellore</h4>
+              <p>B.Tech in Computer Science and Engineering (Information Security)</p>
+              <p class="edu-meta">Expected graduation: August 2028 &middot; CGPA 9.19</p>
+            </div>
+
+            <div class="edu-item">
+              <h4>Government Higher Secondary School, Virinchipuram</h4>
+              <p>Higher Secondary Certificate</p>
+              <p class="edu-meta">2024 &middot; 94.17%</p>
+            </div>
+
+            <div class="edu-item">
+              <h4>Government Higher Secondary School, Virinchipuram</h4>
+              <p>Secondary School Leaving Certificate</p>
+              <p class="edu-meta">2022 &middot; 91.40%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">things I've built</p>
+        <h2>Projects</h2>
+        <p class="section-note">Click a project title to open its code on GitHub.</p>
+
+        <div class="project-list">
+
+          <!-- ---------- PROJECT 1: WearNext ---------- -->
+          <article class="project reveal">
+            <span class="project-number">01</span>
+            <h3>
+              <!-- ADD LINK 5: GitHub repo of WearNext. Clicking anywhere on the card opens this -->
+              <a href="https://github.com/Mohammed-ILYAS357/WearNext" target="_blank" rel="noopener" class="project-link">WearNext</a>
+            </h3>
+            <p class="project-tag">Automated daily outfit selection</p>
+            <p>
+              A fully offline, installable app that cuts down the daily "what do I wear?" decision.
+              It rotates outfits intelligently, keeps track of laundry and lets you schedule outfits on a calendar.
+            </p>
+            <ul class="chips">
+              <li>React 19</li>
+              <li>Vite</li>
+              <li>Tailwind CSS v4</li>
+              <li>IndexedDB</li>
+              <li>Service Worker</li>
+              <li>PWA</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-hint">View code &rarr;</span>
+              <!-- ADD LINK 6: live website of WearNext (your Vercel link). Delete this line if there is none -->
+              <a href="https://wear-next.vercel.app/" target="_blank" rel="noopener" class="live-link">Live demo &#8599;</a>
+            </div>
+          </article>
+
+          <!-- ---------- PROJECT 2: BusiWage ---------- -->
+          <article class="project reveal">
+            <span class="project-number">02</span>
+            <h3>
+              <a href="https://github.com/Mohammed-ILYAS357/BusiWage" target="_blank" rel="noopener" class="project-link">BusiWage</a>
+            </h3>
+            <p class="project-tag">Daily-wage workforce management</p>
+            <p>
+              A mobile-first app for contractors to manage daily-wage workers. It handles attendance,
+              automatic wage calculation, partial salary payments and real-time payment tracking,
+              with role-based access and an interactive calendar.
+            </p>
+            <ul class="chips">
+              <li>React</li>
+              <li>PWA</li>
+              <li>Role-based access</li>
+              <li>Mobile-first</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-hint">View code &rarr;</span>
+              <a href="https://busi-wage.vercel.app/" target="_blank" rel="noopener" class="live-link">Live demo &#8599;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <p class="eyebrow">proud moments</p>
+        <h2>Achievements</h2>
+
+        <ul class="achievements">
+          <li class="reveal">
+            <h3>STARS scholarship</h3>
+            <p>Received a 100% tuition fee waiver for my entire course at VIT Vellore (2024 to 2028).</p>
+          </li>
+          <li class="reveal">
+            <h3>District 1st</h3>
+            <p>Secured the District 1st position in higher secondary education among rural government schools.</p>
+          </li>
+          <li class="reveal">
+            <h3>300+ LeetCode problems</h3>
+            <p>Solved over 300 problems, focused on building logic and understanding data structures.</p>
+          </li>
+          <li class="reveal">
+            <h3>Research paper at ICCES 2026</h3>
+            <p>
+              Presented <em>CTAM: A Cyber Threat Analysis and Mitigation Framework Using Machine Learning,
+              Threat Intelligence, and LLM-Assisted Remediation</em>, together with faculty members.
+            </p>
+            <a href="https://drive.google.com/file/d/1b7o3yngYFaAX6LEFCLGZDHcXIvkqyknA/view" target="_blank" rel="noopener" class="text-link">See the Certificate &#8599;</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">my toolkit</p>
+        <h2>Technical skills</h2>
+
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3>Foundations</h3>
+            <ul class="chips">
+              <li>DSA</li><li>OOPS</li><li>OS</li><li>Computer Networks</li><li>DBMS</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="chips">
+              <li>C</li><li>C++</li><li>Java</li><li>Python</li><li>JavaScript</li><li>TypeScript</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Frameworks and libraries</h3>
+            <ul class="chips">
+              <li>React</li><li>Tailwind CSS</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Tools and databases</h3>
+            <ul class="chips">
+              <li>VS Code</li><li>Git</li><li>Vercel</li><li>Vite</li><li>IndexedDB</li><li>MongoDB</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container contact reveal">
+        <p class="eyebrow">say hello</p>
+        <h2>Let's work together</h2>
+        <p class="contact-text">
+          I'm open to internships and happy to chat about projects, ideas or opportunities.
+          The easiest way to reach me is by email.
+        </p>
+
+        <a href="mailto:mohammedilyas3579@gmail.com" class="btn btn-primary">mohammedilyas3579@gmail.com</a>
+        <p class="phone">or call <a href="tel:+917395837954">+91 73958 37954</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Mohammed Ilyas M. Designed and coded by me.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
